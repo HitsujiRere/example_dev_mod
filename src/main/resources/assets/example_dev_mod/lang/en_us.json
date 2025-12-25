@@ -1,0 +1,13 @@
+{
+  "itemGroup.example_dev_mod": "Example Mod Tab",
+  "block.example_dev_mod.example_block": "Example Block",
+  "item.example_dev_mod.example_item": "Example Item",
+
+  "example_dev_mod.configuration.title": "Example Dev Mod Configs",
+  "example_dev_mod.configuration.section.example_dev_mod.common.toml": "Example Dev Mod Configs",
+  "example_dev_mod.configuration.section.example_dev_mod.common.toml.title": "Example Dev Mod Configs",
+  "example_dev_mod.configuration.items": "Item List",
+  "example_dev_mod.configuration.logDirtBlock": "Log Dirt Block",
+  "example_dev_mod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "example_dev_mod.configuration.magicNumber": "Magic Number"
+}
